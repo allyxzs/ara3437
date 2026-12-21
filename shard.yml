@@ -1,0 +1,10 @@
+name: ara3437
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Berries Sowing Calendar — turns a sowing day for berry bushes into germination, harvest and succession dates (ARA 3437, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3437:
+    main: src/main.cr
