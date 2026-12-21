@@ -1,0 +1,33 @@
+{
+ "n": 3437,
+ "name": "Berries Sowing Calendar",
+ "function": "turns a sowing day for berry bushes into germination, harvest and succession dates",
+ "palette": "#e879f9",
+ "layout": "ledger",
+ "port": 34370,
+ "defaults": [
+  60.0,
+  14.0,
+  90.0,
+  14.0
+ ],
+ "result": [
+  74.0,
+  150.0,
+  74.0,
+  76.0
+ ],
+ "inputs": [
+  "Sowing day of year (1-365)",
+  "Germination (days)",
+  "Days to harvest",
+  "Succession interval (days)"
+ ],
+ "outputs": [
+  "Germination day",
+  "Harvest day",
+  "Next sowing day",
+  "Season length (days)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"44\" cy=\"70\" r=\"20\" fill=\"#e879f9\"/><circle cx=\"76\" cy=\"70\" r=\"20\" fill=\"#e879f9\" opacity=\".7\"/><circle cx=\"60\" cy=\"44\" r=\"18\" fill=\"#e879f9\" opacity=\".85\"/><path d=\"M60 28 #e879f964 18 74 12 86 12\" fill=\"none\" stroke=\"#4ade80\" stroke-width=\"6\"/></svg>"
+}
